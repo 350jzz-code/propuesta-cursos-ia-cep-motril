@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Propuesta de tres cursos online de IA pedagógica · CEP de Motril</title>
+<meta name="description" content="Ruta de tres cursos online de 40 h para el AVFP que cubre las seis áreas del MRCDD en nivel B2, con justificación, condiciones y decisiones que se solicitan.">
+<style>
+:root{--ink:#1c2430;--mute:#5a6472;--paper:#fbfaf7;--card:#fff;--line:#e2ddd0;--teal:#0f5c63;--teal-soft:#dcedee;--amber:#8a4b08;--amber-soft:#fbefd9;--red:#9b2c2c}
+@media (prefers-color-scheme:dark){:root{--ink:#e9ecf0;--mute:#a3acb8;--paper:#14181d;--card:#1b2027;--line:#2c333c;--teal:#6cc3ca;--teal-soft:#16393d;--amber:#f0b668;--amber-soft:#3a2a12;--red:#f08a8a}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:920px;margin:0 auto;padding:0 22px}
+header.top{border-bottom:1px solid var(--line);padding:44px 0 30px}
+.kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);font-weight:700;margin:0 0 10px}
+h1{font:700 clamp(28px,5vw,42px)/1.15 "Fraunces",Georgia,serif;margin:0 0 14px}
+.lead{font-size:19px;color:var(--mute);margin:0 0 18px;max-width:720px}
+.meta{font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:6px 18px}
+.meta b{color:var(--ink)}
+nav.toc{position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--line);z-index:5}
+nav.toc .wrap{display:flex;gap:4px 16px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px;font-size:14px;align-items:center}
+nav.toc a{color:var(--mute);text-decoration:none;padding:2px 0}
+nav.toc a:hover,nav.toc a:focus{color:var(--teal);text-decoration:underline}
+nav.toc button{margin-left:auto;font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:5px 12px;cursor:pointer}
+section{padding:38px 0 6px}
+h2{font:700 27px/1.25 "Fraunces",Georgia,serif;margin:0 0 6px}
+h2 .n{color:var(--teal);margin-right:8px}
+h3{font-size:18px;margin:0 0 6px}
+p{margin:0 0 14px}
+.sub{color:var(--mute);margin-bottom:20px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.kpi b{display:block;font:700 34px/1 "Fraunces",Georgia,serif;color:var(--teal)}
+.kpi span{font-size:14px;color:var(--mute)}
+.ask{background:var(--teal-soft);border-left:5px solid var(--teal);border-radius:0 12px 12px 0;padding:18px 22px;margin:18px 0}
+.ask ol{margin:8px 0 0;padding-left:22px}
+.ask li{margin-bottom:8px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.card .big{font:700 30px/1 "Fraunces",Georgia,serif;color:var(--teal);display:block;margin-bottom:6px}
+.card p{margin:0 0 8px;font-size:16px}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:2px 9px;border-radius:99px;margin-bottom:8px}
+.t-ok{background:var(--teal-soft);color:var(--teal)}
+.t-no{background:var(--amber-soft);color:var(--amber)}
+.note{background:var(--amber-soft);border-left:5px solid var(--amber);border-radius:0 12px 12px 0;padding:14px 20px;margin:18px 0;font-size:16px}
+.note b{color:var(--amber)}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);font-size:15px;margin:14px 0}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:center}
+th{background:var(--teal-soft);color:var(--teal);font-size:13px}
+td:first-child,th:first-child{text-align:left}
+td.b2{background:var(--teal-soft);color:var(--teal);font-weight:600}
+td.em{background:var(--teal);color:#fff;font-weight:700}
+@media (prefers-color-scheme:dark){td.em{color:#0b1a1c}}
+tr.sum td{font-weight:700;border-top:2px solid var(--teal)}
+.course{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:0 0 18px}
+.course header{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline;margin-bottom:8px}
+.course h3{font:700 22px/1.25 "Fraunces",Georgia,serif;margin:0}
+.hrs{font-weight:700;color:var(--teal);white-space:nowrap}
+.course .why{color:var(--mute);margin-bottom:12px}
+.course ul{margin:0 0 12px;padding-left:0;list-style:none}
+.course li{display:grid;grid-template-columns:54px 1fr;gap:10px;padding:6px 0;border-top:1px solid var(--line);font-size:15.5px}
+.course li:first-child{border-top:0}
+.course li .h{color:var(--teal);font-weight:700}
+.course li em{color:var(--mute);font-style:normal;font-size:13.5px}
+.prod{background:var(--teal-soft);border-radius:10px;padding:10px 14px;font-size:15.5px}
+.risks{width:100%}
+.risks td{text-align:left;vertical-align:top}
+.risks th{text-align:left}
+ol.steps{padding-left:22px}
+ol.steps li{margin-bottom:8px}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:24px 0 50px;font-size:14px;color:var(--mute)}
+footer a{color:var(--teal)}
+footer ul{padding-left:20px}
+@media (max-width:720px){.kpis{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:1fr}body{font-size:16px}table{font-size:13px}th,td{padding:7px 5px}}
+@media print{nav.toc{display:none}body{background:#fff;color:#000;font-size:12px}.course,.card,.kpi{break-inside:avoid}section{padding-top:20px}a{color:#000}}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <p class="kicker">Asesoría de Formación · CEP de Motril</p>
+  <h1>Tres cursos online de IA pedagógica para llegar al nivel B2 de competencia digital docente</h1>
+  <p class="lead">Una ruta de 120 horas para el AVFP, pensada para que cada curso valga por sí solo y los tres, juntos, cubran las seis áreas del MRCDD.</p>
+  <div class="meta"><span><b>Documento:</b> propuesta para valoración de la Dirección</span><span><b>Fecha:</b> 7 de diciembre de 2026</span><span><b>Estado:</b> borrador de diseño</span></div>
+</div></header>
+
+<nav class="toc" aria-label="Índice"><div class="wrap">
+  <a href="#resumen">Resumen</a><a href="#porque">Por qué</a><a href="#cursos">Los cursos</a><a href="#b2">Acreditación B2</a><a href="#ia">IA</a><a href="#riesgos">Riesgos</a><a href="#pasos">Pasos</a><a href="#fuentes">Fuentes</a>
+  <button type="button" onclick="window.print()">Imprimir / PDF</button>
+</div></nav>
+
+<main class="wrap">
+
+<section id="resumen">
+  <h2><span class="n">1</span>Resumen de la propuesta</h2>
+  <p>Se propone diseñar y ofrecer en el AVFP tres cursos online de <b>40 horas</b> sobre uso pedagógico y ético de la inteligencia artificial, con una continuidad deliberada: criterio y recursos, evaluación, e inclusión y accesibilidad. Cada curso trabaja <b>las seis áreas del Marco de Referencia de la Competencia Digital Docente en nivel B2</b> y pone el énfasis en dos de ellas, de modo que la ruta completa suma 120 horas.</p>
+  <div class="kpis">
+    <div class="kpi"><b>3</b><span>cursos online complementarios</span></div>
+    <div class="kpi"><b>40 h</b><span>cada curso (estructura de 5 módulos)</span></div>
+    <div class="kpi"><b>120 h</b><span>en total; el mínimo para B2 es de 70 h</span></div>
+    <div class="kpi"><b>6/6</b><span>áreas del MRCDD en B2 en cada curso</span></div>
+  </div>
+  <div class="ask">
+    <h3>Qué se solicita a la Dirección</h3>
+    <ol>
+      <li><b>Valoración y visto bueno</b> a la temática y a la estructura de la ruta.</li>
+      <li><b>Autorización para consultar</b> al Servicio de Formación dos asuntos que condicionan el diseño: si la exigencia de «todas las áreas» se aplica a cada actividad o a la suma, y quién reconoce cada curso nuevo para la acreditación.</li>
+      <li><b>Decidir el cauce</b>: producción propia del CEP para ofrecerla a la red, o presentación a una convocatoria de FSE+ cuando se conozca.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="porque">
+  <h2><span class="n">2</span>Por qué estos tres cursos</h2>
+  <p class="sub">La propuesta nace de comparar la oferta de los CEP de Andalucía entre 2022/23 y 2026/27 (13.057 actividades, sin GT ni FC) con las prioridades de este curso.</p>
+  <div class="grid2">
+    <div class="card"><span class="big">13 títulos</span><p><b>La IA crece por réplica, no por variedad.</b> Hay 122 actividades de IA en 2026/27 (8,3 % del total, frente al 1,0 % de 2022/23). El 92 % es online, pero 112 cursos online se reparten en solo 13 títulos, casi todos centrados en herramientas.</p><p>Lo que falta es el <b>uso pedagógico y ético</b>: evaluar, incluir y decidir con criterio.</p></div>
+    <div class="card"><span class="big">72 → 7</span><p><b>La inclusión casi no tiene oferta online.</b> En 2025/26 hubo 72 actividades sobre TEA y solo 7 en línea. En accesibilidad digital y comunicación aumentativa hubo 25 con 3 online, y en 2026/27 hay 9 sin ninguna online.</p><p>Los 12 cursos online de atención a la diversidad tienen 12 títulos distintos: cada CEP hace el suyo.</p></div>
+    <div class="card"><span class="big">≈360 → 46</span><p><b>La formación de CDD ha caído.</b> Las actividades de competencia digital por niveles pasan de unas 360 en 2024/25 a unas 100 en 2025/26 y 46 en 2026/27. Conviene revisar si existe un itinerario completo que cubra las áreas 4 a 6.</p></div>
+    <div class="card"><span class="big">0</span><p><b>Motril no tiene curso online propio de pedagogía.</b> De sus 15 actividades online en 2026/27, todas son regionales o replicadas. En cambio, tiene buena cobertura presencial en inclusión (7 de 61, un 11,5 %, frente al 8,7 % regional), lo que da base para producir.</p></div>
+  </div>
+  <h3 style="margin-top:22px">Encaje con el marco de este curso</h3>
+  <p>Las instrucciones de GT y FC de 3 de septiembre de 2026 <b>autorizan por primera vez la IA</b>, solo con aplicaciones oficiales de la Consejería y sin datos de menores. La Resolución de 25 de agosto de 2026 (BOJA 168) sitúa en la Línea I la escuela inclusiva y la competencia digital, y en la Línea II el marco DigCompEdu. Además, el programa FSE+ Andalucía incluye entre sus objetivos específicos una educación y formación inclusivas y de calidad (OE 4.F), con precedente de formación docente 100 % online en el AVFP (PROA+ «Transfórmate»).</p>
+  <div class="note"><b>Cautela sobre los datos.</b> Las categorías del análisis son automáticas y se han construido por títulos, así que sirven para ver tendencias y no cifras exactas por tema. El curso 2026/27 está incompleto (corte a 7 de diciembre de 2026) y 2022/23 también parece parcial.</div>
+</section>
+
+<section id="cursos">
+  <h2><span class="n">3</span>Los tres cursos</h2>
+  <p class="sub">Estructura común: inicio (1 h), cinco módulos (7 + 8 + 8 + 8 + 7 h) y cierre (1 h) = 40 h, según la guía de montaje de cursos del AVFP. Destinatarios propuestos: profesorado de todas las etapas.</p>
+
+  <article class="course">
+    <header><h3>Curso 1 · IA en el aula: criterio, ética y recursos</h3><span class="hrs">40 h · énfasis: áreas 1 y 2</span></header>
+    <p class="why"><b>Problema que atiende:</b> abundan los cursos de herramientas y faltan los de criterio de uso, protección de datos y verificación de recursos.</p>
+    <ul>
+      <li><span class="h">7 h</span><span><b>Criterio, ética y datos.</b> Herramientas autorizadas, datos de menores y protocolo. <em>Áreas 1 y 2</em></span></li>
+      <li><span class="h">8 h</span><span><b>Crear y adaptar recursos con IA.</b> Selección, verificación y licencias. <em>Área 2</em></span></li>
+      <li><span class="h">8 h</span><span><b>Colaborar y mejorar la práctica.</b> Plan de uso con el claustro. <em>Área 1</em></span></li>
+      <li><span class="h">8 h</span><span><b>Enseñar con IA en el aula.</b> Del recurso a la secuencia, con apoyos. <em>Áreas 3 y 5</em></span></li>
+      <li><span class="h">7 h</span><span><b>Evaluar y alumnado competente.</b> Evidencias y tareas sin datos identificables. <em>Áreas 4 y 6</em></span></li>
+    </ul>
+    <div class="prod"><b>Producto final:</b> protocolo de uso de IA del aula y banco de cinco recursos verificados con licencia abierta.</div>
+  </article>
+
+  <article class="course">
+    <header><h3>Curso 2 · Evaluar y retroalimentar con apoyo de IA</h3><span class="hrs">40 h · énfasis: áreas 3 y 4</span></header>
+    <p class="why"><b>Problema que atiende:</b> la evaluación competencial está mezclada con cursos de plataformas y no tiene una oferta propia con instrumentos concretos.</p>
+    <ul>
+      <li><span class="h">7 h</span><span><b>Situaciones de aprendizaje con IA como apoyo al diseño.</b> <em>Área 3</em></span></li>
+      <li><span class="h">8 h</span><span><b>Instrumentos de evaluación.</b> Rúbricas, criterios y evidencias. <em>Área 4</em></span></li>
+      <li><span class="h">8 h</span><span><b>Retroalimentación y decisiones a partir de evidencias.</b> <em>Áreas 4 y 3</em></span></li>
+      <li><span class="h">8 h</span><span><b>Criterio profesional y recursos.</b> Verificar, citar y compartir materiales de evaluación. <em>Áreas 1 y 2</em></span></li>
+      <li><span class="h">7 h</span><span><b>Evaluación inclusiva y alumnado.</b> Ajustes y tareas del alumnado. <em>Áreas 5 y 6</em></span></li>
+    </ul>
+    <div class="prod"><b>Producto final:</b> una situación de aprendizaje con rúbrica y plan de retroalimentación.</div>
+  </article>
+
+  <article class="course">
+    <header><h3>Curso 3 · Aula inclusiva y accesible con apoyos digitales e IA</h3><span class="hrs">40 h · énfasis: áreas 5 y 6</span></header>
+    <p class="why"><b>Problema que atiende:</b> el cruce entre inclusión y competencia digital (DUA, accesibilidad, comunicación aumentativa) tiene muy poca oferta online y encaja con la prioridad de atención a la diversidad y con el OE 4.F de FSE+.</p>
+    <ul>
+      <li><span class="h">7 h</span><span><b>DUA y accesibilidad de materiales.</b> <em>Áreas 5 y 2</em></span></li>
+      <li><span class="h">8 h</span><span><b>Personalización y apoyos.</b> SAAC, lectura fácil, ARASAAC; IA sin datos de menores. <em>Área 5</em></span></li>
+      <li><span class="h">8 h</span><span><b>Competencia digital del alumnado y bienestar digital.</b> <em>Área 6</em></span></li>
+      <li><span class="h">8 h</span><span><b>Enseñar y evaluar de forma inclusiva.</b> Secuencias y rúbricas accesibles. <em>Áreas 3 y 4</em></span></li>
+      <li><span class="h">7 h</span><span><b>Práctica reflexiva y comunidad.</b> Difusión y mejora continua. <em>Área 1</em></span></li>
+    </ul>
+    <div class="prod"><b>Producto final:</b> una unidad accesible aplicada en el aula y un plan de competencia digital del alumnado.</div>
+  </article>
+</section>
+
+<section id="b2">
+  <h2><span class="n">4</span>Cómo se llega al nivel B2</h2>
+  <p>Cada curso toca las seis áreas en B2 (la casilla oscura marca el énfasis). El resultado es que cualquier curso cumple por sí mismo la condición de atender todas las áreas, y la suma supera las horas exigidas.</p>
+  <table>
+    <caption class="sr" style="position:absolute;left:-9999px">Matriz de áreas del MRCDD por curso</caption>
+    <thead><tr><th scope="col">Curso</th><th scope="col">Á1 Compromiso</th><th scope="col">Á2 Contenidos</th><th scope="col">Á3 Enseñanza</th><th scope="col">Á4 Evaluación</th><th scope="col">Á5 Alumnado</th><th scope="col">Á6 CD alumnado</th><th scope="col">Horas</th></tr></thead>
+    <tbody>
+      <tr><td>1 · Criterio, ética y recursos</td><td class="em">B2</td><td class="em">B2</td><td class="b2">B2</td><td class="b2">B2</td><td class="b2">B2</td><td class="b2">B2</td><td>40</td></tr>
+      <tr><td>2 · Evaluar y retroalimentar</td><td class="b2">B2</td><td class="b2">B2</td><td class="em">B2</td><td class="em">B2</td><td class="b2">B2</td><td class="b2">B2</td><td>40</td></tr>
+      <tr><td>3 · Aula inclusiva y accesible</td><td class="b2">B2</td><td class="b2">B2</td><td class="b2">B2</td><td class="b2">B2</td><td class="em">B2</td><td class="em">B2</td><td>40</td></tr>
+      <tr class="sum"><td>Ruta completa</td><td>B2</td><td>B2</td><td>B2</td><td>B2</td><td>B2</td><td>B2</td><td>120</td></tr>
+    </tbody>
+  </table>
+  <div class="grid2">
+    <div class="card"><span class="tag t-ok">Verificado</span><p>Según el resumen sindical (CSIF) de la convocatoria de acreditación por la vía de la formación 2023/24 y el Acuerdo de la Conferencia Sectorial de 23/06/2022 (BOE, para A1): se exigen actividades con una duración total mínima de 40 h (A1), 50 h (A2), 60 h (B1) o 70 h (B2), sin contar congresos ni jornadas.</p><p>Las actividades han de estar reconocidas por la Administración y atender a todas las áreas del nivel (o superior).</p></div>
+    <div class="card"><span class="tag t-no">Sin confirmar</span><p>Si «todas las áreas» se exige a cada actividad o a la suma; quién reconoce cada curso nuevo para este fin; y cómo se asignan los indicadores B2 en Séneca (244). No he podido abrir el anexo completo del BOE ni una instrucción autonómica vigente.</p><p>El diseño cubre las dos lecturas. Con cualquier pareja de cursos ya se llega a 80 h.</p></div>
+  </div>
+</section>
+
+<section id="ia">
+  <h2><span class="n">5</span>Condiciones de uso de la IA</h2>
+  <p>Los tres cursos incorporan estas condiciones de las instrucciones de 2026/27 como contenido y como norma de las tareas:</p>
+  <ul>
+    <li>Solo se usan <b>aplicaciones oficiales autorizadas por la Consejería</b>.</li>
+    <li>No se introduce <b>ningún dato personal, imagen ni voz de menores</b> en herramientas de IA. El área 6 se trabaja con tareas del alumnado sin datos identificables.</li>
+    <li>Las tareas se evalúan con escala «Superada» y cada curso lleva un bloque específico de criterio y verificación.</li>
+  </ul>
+</section>
+
+<section id="riesgos">
+  <h2><span class="n">6</span>Riesgos y cómo se abordan</h2>
+  <table class="risks">
+    <thead><tr><th scope="col">Riesgo</th><th scope="col">Respuesta propuesta</th></tr></thead>
+    <tbody>
+      <tr><td><b>Duplicidad con «CDD nivel B2» (70 h, unas 25 ediciones en 2026/27)</b></td><td>Diferenciar por tema (IA pedagógica, evaluación, inclusión), por duración y por producto aplicado en el aula. Pendiente de validar con el Servicio de Formación.</td></tr>
+      <tr><td><b>Reconocimiento para acreditación</b></td><td>Consulta previa antes de montar nada; sin ella, los cursos serían útiles pero no acreditarían.</td></tr>
+      <tr><td><b>Convocatoria FSE+ y sus estándares</b></td><td>No he encontrado documento público con la convocatoria, los importes ni los estándares de diseño. Hay que pedirlos y adaptar la estructura si cambia.</td></tr>
+      <tr><td><b>Niveles B2 sin indicadores asignados</b></td><td>Los niveles son el objetivo de diseño. Falta asignar los indicadores concretos del MRCDD antes de la memoria del curso.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="pasos">
+  <h2><span class="n">7</span>Próximos pasos</h2>
+  <ol class="steps">
+    <li>Valoración de la Dirección y decisión sobre el cauce (producción propia o convocatoria FSE+).</li>
+    <li>Consulta al Servicio de Formación: regla por actividad o por suma, y reconocimiento de los cursos.</li>
+    <li>Asignación de indicadores B2 por área y por módulo.</li>
+    <li>Montaje en el AVFP siguiendo la guía de cursos (Inicio, Módulos, Fin y Gestión).</li>
+    <li>Edición piloto y revisión antes de ofrecerla a la red.</li>
+  </ol>
+  <p class="sub">Las fechas se fijarán cuando se conozcan las respuestas de los puntos 1 y 2.</p>
+</section>
+
+</main>
+
+<footer id="fuentes"><div class="wrap">
+  <h3>Fuentes</h3>
+  <ul>
+    <li>Instrucciones de 3 de septiembre de 2026, de la Dirección General de Innovación y Formación del Profesorado, sobre GT y FC del curso 2026/27.</li>
+    <li><a href="https://www.juntadeandalucia.es/boja/2026/168/15.html">Resolución de 25 de agosto de 2026, líneas estratégicas de formación 2026/27 (BOJA 168)</a>.</li>
+    <li><a href="https://www.mites.gob.es/UAFSE/ficheros/FSE21_27/programas/regionales/andalucia/pro_andalucia.pdf">Programa FSE+ Andalucía 2021-2027 (MITES/UAFSE)</a> y <a href="https://www.juntadeandalucia.es/sites/default/files/inline-files/2023/05/Cuadriptico%20FSE%2B.pdf">cuadríptico FSE+ Andalucía (OE 4.F)</a>.</li>
+    <li><a href="https://cdn.juntadeandalucia.es/sites/default/files/2025-04/20250421_Instrucciones_Formacion_PROA_T%28F%29.pdf">Instrucciones de 21/04/2025, formación PROA+ «Transfórmate»</a>.</li>
+    <li>Resumen CSIF de la convocatoria de acreditación de la competencia digital docente por la vía de la formación 2023/24, y Acuerdo de la Conferencia Sectorial de 23/06/2022 (BOE).</li>
+    <li>Análisis propio de la oferta formativa de los CEP 2022/23–2026/27: dashboard «Oferta formativa CEP Andalucía» y hoja de actividades 2026/27 (corte a 7/12/2026).</li>
+  </ul>
+  <p>Asesoría de Formación · CEP de Motril. Borrador de trabajo para valoración.</p>
+</div></footer>
+
+</body>
+</html>
